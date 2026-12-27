@@ -1,86 +1,164 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Somya Chouhan Portfolio</title>
-    <link rel="stylesheet" href="style.css"
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somya Chouhan | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Somya Chouhan</h1>
-    <p>Student | Python Developer | Learning Web Development</p>
+    <nav class="navbar">
+        <a href="#top" class="nav-brand">Somya Chouhan</a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <button type="button" id="themeButton" class="theme-button">🌙 Dark Mode</button>
+    </nav>
 
-    <hr>
+    <header id="top" class="hero">
+        <h1>Somya Chouhan</h1>
+        <p class="subtitle">B.Tech CSE Student | Python Developer | Learning Web &amp; Cloud</p>
+        <div class="hero-actions">
+            <a href="#projects" class="btn-primary">View Projects</a>
+            <a href="https://github.com/Somya-aa" target="_blank" rel="noopener noreferrer" class="btn-secondary">GitHub Profile</a>
+        </div>
+    </header>
 
-    <h2>About Me</h2>
-    <p>
-        Hello! I'm Somya Chouhan, a B.Tech student passionate about programming,
-        problem-solving, and technology. I enjoy building projects using
-        Python, APIs, Object-Oriented Programming, and Web Development.
-    </p>
+    <main class="container">
+        <section id="about" class="card">
+            <h2>About Me</h2>
+            <p>
+                Hello! I'm Somya Chouhan, a B.Tech Computer Science and Engineering student passionate about
+                programming, problem-solving, Linux, and automation. I enjoy building practical projects using
+                Python, Flask, APIs, Object-Oriented Programming, and Web Development.
+            </p>
+        </section>
 
-    <hr>
+        <section id="skills" class="card">
+            <h2>Skills</h2>
+            <ul class="skill-list">
+                <li class="skill-pill">C &amp; C++</li>
+                <li class="skill-pill">Python</li>
+                <li class="skill-pill">Flask</li>
+                <li class="skill-pill">HTML &amp; CSS</li>
+                <li class="skill-pill">Linux</li>
+                <li class="skill-pill">OOP</li>
+                <li class="skill-pill">Git &amp; GitHub</li>
+                <li class="skill-pill">API Integration</li>
+                <li class="skill-pill">Google Gemini API</li>
+            </ul>
+        </section>
 
-    <h2>Skills</h2>
-    <ul>
-        <li>C and C++</li>
-        <li>Python</li>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>Linux</li>
-        <li>Object-Oriented Programming (OOP)</li>
-        <li>Git & GitHub</li>
-        <li>API Integration</li>
-    </ul>
+        <section id="projects" class="card">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>CampusAI</h3>
+                    <p>AI-powered college assistant web app with multi-turn chat, starter prompts, and dark mode.</p>
+                    <span class="tech-tag">Python · Flask · Gemini API</span>
+                    <a href="https://github.com/Somya-aa?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+                </article>
 
-    <hr>
+                <article class="project-card">
+                    <h3>Weather App</h3>
+                    <p>Flask weather app displaying live conditions, OpenWeather icons, recent cities, and dark mode.</p>
+                    <span class="tech-tag">Python · Flask · OpenWeather API</span>
+                    <a href="https://github.com/Somya-aa?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+                </article>
 
-    <h2>Projects</h2>
-    <ol>
-        <li>Student Record System (C)</li>
-        <li>Expense Tracker (Python + CSV)</li>
-        <li>Weather App (Python + OpenWeather API)</li>
-        <li>Personal Portfolio Website</li>
-        <li>Number Guessing Game</li>
-        <li>File Organizer</li>
-        <li>CampusAI</li>
-    </ol>
+                <article class="project-card">
+                    <h3>Linux Monitor Lite</h3>
+                    <p>Lightweight Linux CLI monitor tracking CPU, RAM, uptime, disk space, and usage alerts via /proc.</p>
+                    <span class="tech-tag">Python · Linux /proc</span>
+                    <a href="https://github.com/Somya-aa?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+                </article>
 
-    <hr>
+                <article class="project-card">
+                    <h3>Expense Tracker System</h3>
+                    <p>Command-line personal finance tool for logging, categorizing, and summarizing daily expenses.</p>
+                    <span class="tech-tag">Python · CSV</span>
+                    <a href="https://github.com/Somya-aa?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+                </article>
 
-    <h2>Education</h2>
-    <table border="3">
-        <tr>
-            <th>Course</th>
-            <th>Institute</th>
-            <th>Year</th>
-        </tr>
-        <tr>
-            <td>B.Tech</td>
-            <td>Bikaner Technical University</td>
-            <td>2025 - Present</td>
-        </tr>
-      
-    </table>
+                <article class="project-card">
+                    <h3>Student Record System</h3>
+                    <p>Console application to add, search, update, and persist student records cleanly.</p>
+                    <span class="tech-tag">C · File Handling</span>
+                    <a href="https://github.com/Somya-aa?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+                </article>
 
-    <hr>
+                <article class="project-card">
+                    <h3>File Organizer &amp; Mini Apps</h3>
+                    <p>Automation script to sort downloads by extension alongside Quiz App and Number Guessing Game.</p>
+                    <span class="tech-tag">Python · Automation</span>
+                    <a href="https://github.com/Somya-aa?tab=repositories" target="_blank" rel="noopener noreferrer">View on GitHub &rarr;</a>
+                </article>
+            </div>
+        </section>
 
-    <h2>Achievements</h2>
-    <ul>
-        <li>Google Student Ambassador</li>
-        <li>Built Python projects using APIs and OOP</li>
-        <li>Actively learning Web Development</li>
-    </ul>
+        <section id="education" class="card">
+            <h2>Education</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Institute</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>B.Tech (CSE)</td>
+                        <td>Bikaner Technical University</td>
+                        <td>2025 - Present</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-    <hr>
+        <section id="achievements" class="card">
+            <h2>Achievements</h2>
+            <ul class="bullet-list">
+                <li>Google Student Ambassador</li>
+                <li>Participating in Google Cloud Arcade</li>
+                <li>Built Python &amp; Flask projects using APIs and OOP</li>
+                <li>Actively exploring Linux, DevOps, and Web Development</li>
+            </ul>
+        </section>
 
-    <h2>Contact</h2>
-    <p>Email: chouhansomya0546@gmail.com</p>
-    <p>GitHub: github.com/Somya-aa</p>
+        <section id="contact" class="card">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:chouhansomya0546@gmail.com">chouhansomya0546@gmail.com</a></p>
+            <p>GitHub: <a href="https://github.com/Somya-aa" target="_blank" rel="noopener noreferrer">github.com/Somya-aa</a></p>
+        </section>
+    </main>
 
-    <hr>
+    <footer class="footer">
+        <p>&copy; 2026 Somya Chouhan. All Rights Reserved.</p>
+    </footer>
 
-    <p>&copy; 2026 Somya. All Rights Reserved.</p>
+    <script>
+        const THEME_KEY = "portfolio-dark-mode";
+        const themeButton = document.getElementById("themeButton");
+
+        function applyTheme(isDark) {
+            document.body.classList.toggle("dark-mode", isDark);
+            themeButton.textContent = isDark ? "☀️ Light Mode" : "🌙 Dark Mode";
+        }
+
+        applyTheme(localStorage.getItem(THEME_KEY) === "true");
+
+        themeButton.addEventListener("click", function () {
+            const isDark = !document.body.classList.contains("dark-mode");
+            applyTheme(isDark);
+            localStorage.setItem(THEME_KEY, String(isDark));
+        });
+    </script>
 
 </body>
 </html>
-
