@@ -133,7 +133,10 @@
 
         <section id="contact" class="card">
             <h2>Contact</h2>
-            <p>Email: <a href="mailto:chouhansomya0546@gmail.com">chouhansomya0546@gmail.com</a></p>
+            <p class="contact-row">
+                <span>Email: <a href="mailto:chouhansomya0546@gmail.com">chouhansomya0546@gmail.com</a></span>
+                <button type="button" id="copyEmailBtn" class="copy-email-btn">Copy Email</button>
+            </p>
             <p>GitHub: <a href="https://github.com/Somya-aa" target="_blank" rel="noopener noreferrer">github.com/Somya-aa</a></p>
         </section>
     </main>
@@ -158,6 +161,19 @@
             applyTheme(isDark);
             localStorage.setItem(THEME_KEY, String(isDark));
         });
+
+        const copyEmailBtn = document.getElementById("copyEmailBtn");
+        if (copyEmailBtn) {
+            copyEmailBtn.addEventListener("click", async function () {
+                try {
+                    await navigator.clipboard.writeText("chouhansomya0546@gmail.com");
+                    copyEmailBtn.textContent = "Copied!";
+                    setTimeout(() => { copyEmailBtn.textContent = "Copy Email"; }, 1500);
+                } catch (err) {
+                    console.error("Failed to copy email:", err);
+                }
+            });
+        }
     </script>
 
 </body>

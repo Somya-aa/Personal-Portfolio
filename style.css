@@ -220,6 +220,29 @@ body {
     text-decoration: underline;
 }
 
+.contact-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.copy-email-btn {
+    padding: 4px 10px;
+    border: 1px solid #bfdbfe;
+    border-radius: 6px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.copy-email-btn:hover {
+    background: #dbeafe;
+}
+
 /* ---------- TABLE & LISTS ---------- */
 
 table {
@@ -295,6 +318,16 @@ body.dark-mode .btn-secondary {
 body.dark-mode .theme-button:hover,
 body.dark-mode .btn-secondary:hover {
     background: #374151;
+}
+
+body.dark-mode .copy-email-btn {
+    background: #1e293b;
+    color: #93c5fd;
+    border-color: #334155;
+}
+
+body.dark-mode .copy-email-btn:hover {
+    background: #334155;
 }
 
 body.dark-mode .subtitle,
